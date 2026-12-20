@@ -1,0 +1,785 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>孕妇超级大肚子要生了_临产征兆与待产准备_孕晚期入院指南</title>
+<meta name="description" content="孕晚期孕妈超级大肚子要生了怎么办？临产征兆识别、待产包清单、入院流程、分娩方式选择与陪产护理，一站式孕产指导。">
+<meta name="keywords" content="孕妇超级大肚子要生了,临产征兆,待产包清单,孕晚期,入院待产">
+<style>
+:root{
+  --brand:#c2416b;
+  --brand-dark:#8f2c4d;
+  --brand-light:#fdeef2;
+  --accent:#4b8f8c;
+  --accent-soft:#e3f1f0;
+  --ink:#22262b;
+  --ink-soft:#555c66;
+  --line:#e8dfe3;
+  --bg:#fdf9fa;
+  --white:#ffffff;
+  --radius:18px;
+  --shadow:0 8px 26px rgba(143,44,77,.10);
+  --shadow-lg:0 16px 40px rgba(143,44,77,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1vw + .7rem,1.06rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:12px;top:12px}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(253,249,250,.93);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.02rem,1.5vw,1.22rem);letter-spacing:.02em;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;flex:0 0 auto;
+  background:radial-gradient(circle at 32% 30%,#f6aec2,var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.8rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(194,65,107,.35);
+}
+.nav-toggle{display:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .7rem;font-size:1.15rem;line-height:1;color:var(--brand-dark);background:#fff}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{padding:.45rem .78rem;border-radius:10px;font-size:.92rem;font-weight:500;color:var(--ink-soft);transition:.25s}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.search-box{position:relative}
+.search-box input{
+  width:clamp(150px,20vw,220px);padding:.5rem .8rem .5rem 2.05rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.88rem;color:var(--ink);transition:.25s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px var(--brand-light)}
+.search-box::before{
+  content:"🔍";position:absolute;left:.68rem;top:50%;transform:translateY(-50%);font-size:.78rem;opacity:.7;pointer-events:none;
+}
+.search-hint{position:absolute;top:calc(100% + .4rem);left:0;right:0;background:#fff;border-radius:12px;box-shadow:var(--shadow);padding:.5rem .8rem;font-size:.82rem;color:var(--ink-soft);display:none;z-index:50}
+.search-hint.show{display:block}
+
+/* ---------- hero ---------- */
+.hero{position:relative;padding:clamp(2.2rem,5vw,4rem) 0 clamp(2rem,4vw,3.2rem);overflow:hidden;background:
+  radial-gradient(1100px 480px at 88% -12%,var(--brand-light),transparent 62%),
+  radial-gradient(820px 420px at -8% 110%,var(--accent-soft),transparent 60%);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.badge{display:inline-flex;align-items:center;gap:.45rem;background:#fff;border:1px solid var(--line);color:var(--brand-dark);font-size:.8rem;font-weight:600;padding:.32rem .85rem;border-radius:999px;box-shadow:var(--shadow)}
+h1{font-size:clamp(1.75rem,3.6vw,2.75rem);line-height:1.3;letter-spacing:.01em;margin:1rem 0 .85rem;font-weight:800}
+h1 em{font-style:normal;color:var(--brand);position:relative;white-space:nowrap}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.08em;height:.28em;background:var(--brand-light);z-index:-1;border-radius:4px}
+.hero p.lead{color:var(--ink-soft);font-size:clamp(.95rem,1.1vw,1.06rem);max-width:52ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.94rem;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(194,65,107,.32)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 12px 26px rgba(143,44,77,.36)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow-lg);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stat{
+  position:absolute;left:-6%;bottom:-6%;background:#fff;border-radius:16px;padding:.85rem 1.1rem;box-shadow:var(--shadow);
+  display:flex;gap:.9rem;align-items:center;border:1px solid var(--line);
+}
+.hero-stat strong{font-size:1.35rem;color:var(--brand);line-height:1}
+.hero-stat span{font-size:.78rem;color:var(--ink-soft);line-height:1.4}
+.quick-facts{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.7rem;padding-top:1.3rem;border-top:1px dashed var(--line)}
+.quick-facts div strong{display:block;font-size:1.2rem;color:var(--brand-dark)}
+.quick-facts div span{font-size:.8rem;color:var(--ink-soft)}
+
+/* ---------- sections ---------- */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:72ch;margin-bottom:2rem}
+.sec-head .eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+h2{font-size:clamp(1.4rem,2.5vw,2rem);line-height:1.35;margin:.4rem 0 .6rem;font-weight:800;letter-spacing:.01em}
+.sec-head p{color:var(--ink-soft)}
+h3{font-size:clamp(1.05rem,1.5vw,1.2rem);font-weight:700;margin-bottom:.5rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* sign cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem;
+  transition:transform .25s,box-shadow .25s,border-color .25s;position:relative;overflow:hidden;
+}
+.card::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--brand);transform:scaleY(0);transform-origin:top;transition:transform .3s}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#f0d7e0}
+.card:hover::before{transform:scaleY(1)}
+.card .icon{font-size:1.5rem;margin-bottom:.6rem;display:block}
+.card p{color:var(--ink-soft);font-size:.92rem}
+.card ul{margin:.7rem 0 0 1.05rem;color:var(--ink-soft);font-size:.9rem}
+.card ul li{margin-bottom:.28rem}
+
+/* filter + list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.85rem;font-weight:500;
+  color:var(--ink-soft);transition:.22s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(194,65,107,.28)}
+.checklist-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1rem}
+.check-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.1rem;display:flex;gap:.85rem;align-items:flex-start;
+  transition:.25s;
+}
+.check-item:hover{border-color:#efc9d6;box-shadow:var(--shadow)}
+.check-item .tick{
+  flex:0 0 auto;width:24px;height:24px;border-radius:8px;border:1.6px solid var(--brand);display:grid;place-items:center;
+  font-size:.8rem;color:#fff;background:#fff;transition:.2s;margin-top:.15rem;
+}
+.check-item.done{background:var(--brand-light);border-color:#f3d3de}
+.check-item.done .tick{background:var(--brand);border-color:var(--brand)}
+.check-item.done h3{color:var(--brand-dark)}
+.check-item p{font-size:.86rem;color:var(--ink-soft);margin-top:.15rem}
+.tag{display:inline-block;font-size:.7rem;padding:.1rem .55rem;border-radius:999px;background:var(--accent-soft);color:#31625f;font-weight:600;margin-top:.45rem}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem;font-size:.92rem}
+
+/* timeline */
+.timeline{position:relative;margin-left:.6rem;padding-left:1.6rem;border-left:2px dashed #f0d0db}
+.tl-item{position:relative;padding-bottom:1.7rem}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-2.06rem;top:.35rem;width:14px;height:14px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px var(--brand-light);
+}
+.tl-item strong{display:block;color:var(--brand-dark);font-size:.95rem;margin-bottom:.2rem}
+.tl-item p{color:var(--ink-soft);font-size:.92rem}
+
+/* split chapter */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(1.4rem,4vw,2.8rem);align-items:center}
+.split img{border-radius:22px;box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover}
+.split ul{margin:.9rem 0 0 1.1rem;color:var(--ink-soft)}
+.split ul li{margin-bottom:.5rem}
+.split ul li b{color:var(--ink)}
+
+/* article / info */
+.article-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:1.3rem}
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.article-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.article-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.article-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-body h3{margin:0}
+.article-body p{color:var(--ink-soft);font-size:.9rem}
+.meta{display:flex;align-items:center;gap:.6rem;font-size:.76rem;color:#8890a0;margin-top:auto;padding-top:.5rem;flex-wrap:wrap}
+.like-btn,.fav-btn{display:inline-flex;align-items:center;gap:.28rem;font-size:.78rem;padding:.22rem .6rem;border-radius:999px;border:1px solid var(--line);color:var(--ink-soft);transition:.2s;background:#fff}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.active{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+.fav-btn.active{background:var(--accent-soft);border-color:var(--accent);color:#2d5b58;font-weight:600}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 58%,#d9608a);
+  border-radius:26px;color:#fff;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-band::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.10)}
+.cta-band h2{color:#fff;margin-top:0}
+.cta-band p{color:rgba(255,255,255,.88);font-size:.94rem}
+.cta-band .btn-ghost{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff;backdrop-filter:blur(6px)}
+.cta-band .btn-ghost:hover{background:#fff;color:var(--brand-dark)}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:900px}
+.faq{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.25s}
+.faq.open{border-color:#f0cfda;box-shadow:var(--shadow)}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.95rem 1.15rem;font-weight:600;text-align:left;font-size:.95rem;transition:.2s}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .3s;color:var(--brand);font-size:1rem;flex:0 0 auto}
+.faq.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.15rem;color:var(--ink-soft);font-size:.9rem}
+.faq.open .faq-a{max-height:420px;padding-bottom:1.05rem}
+
+/* footer */
+.site-footer{background:#2a2026;color:#d8cdd3;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h3{color:#fff;font-size:.95rem;margin-bottom:.7rem}
+.site-footer a,.site-footer p{color:#c7bcc3;font-size:.86rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none}
+.site-footer ul li{margin-bottom:.42rem}
+.footer-bottom{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding-top:1.1rem;font-size:.8rem;color:#a7989f}
+
+/* floating */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;
+  display:grid;place-items:center;box-shadow:0 10px 24px rgba(194,65,107,.4);opacity:0;pointer-events:none;transition:.3s;z-index:90;font-size:1rem;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#2a2026;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.85rem;opacity:0;pointer-events:none;transition:.35s;z-index:200;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(34,22,28,.55);display:none;place-items:center;z-index:180;padding:1.2rem}
+.modal.show{display:grid}
+.modal-panel{background:#fff;border-radius:20px;padding:1.6rem;width:min(520px,100%);box-shadow:var(--shadow-lg);max-height:86vh;overflow:auto}
+.modal-panel h3{margin-bottom:.5rem}
+.modal-panel p{color:var(--ink-soft);font-size:.9rem;margin-bottom:.9rem}
+.modal-close{margin-top:1.1rem;width:100%;text-align:center;background:var(--brand);color:#fff;padding:.65rem;border-radius:12px;font-weight:600}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.split,.cta-band{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .hero-stat{left:auto;right:8px;bottom:-14px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.15rem;display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.62rem .7rem}
+  .search-box{width:100%}
+  .search-box input{width:100%}
+  .hero-stat{position:static;margin-top:1rem}
+  .quick-facts{gap:1.1rem}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="孕妇超级大肚子要生了 品牌首页">
+      <span class="logo-mark" aria-hidden="true">孕</span>
+      孕妇超级大肚子要生了
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#signs">临产征兆</a>
+      <a href="#bag">待产包</a>
+      <a href="#process">入院流程</a>
+      <a href="#stories">孕妈笔记</a>
+      <a href="#faq">常见问题</a>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索待产要点" aria-label="搜索页面内容">
+        <div class="search-hint" id="searchHint"></div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">孕晚期 36—41 周 · 待产指南</span>
+        <h1>孕妇<em>超级大肚子要生了</em>？这份临产清单与入院指南请收好</h1>
+        <p class="lead">肚子大到低头看不见脚、翻身要请人帮忙、走路像企鹅——这是孕晚期最真实的模样。当孕妇超级大肚子要生了，身体会提前发出信号；把征兆、物品、路线一次理清，才能把慌乱变成从容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#signs">查看临产征兆 →</a>
+          <a class="btn btn-ghost" href="#bag">打开待产包清单</a>
+        </div>
+        <div class="quick-facts">
+          <div><strong>36周+</strong><span>开始整理待产包</span></div>
+          <div><strong>5分钟</strong><span>规律宫缩参考间隔</span></div>
+          <div><strong>3大信号</strong><span>见红 / 破水 / 宫缩</span></div>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=1200&q=70" alt="孕晚期孕妇超级大肚子要生了，家人陪她在窗边整理待产包">
+        <div class="hero-stat">
+          <strong>24h</strong>
+          <span>随时待命<br>提前备好证件与路线</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="signs">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Signs</span>
+        <h2>孕妇超级大肚子要生了：三类核心临产征兆怎么分辨</h2>
+        <p>孕晚期的身体变化常常前后交叠。分清哪些是“随时可能发动”，哪些是“可以再观察一会儿”，能明显减少不必要的奔波，也能避免真正临产时手忙脚乱。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="icon" aria-hidden="true">🩸</span>
+          <h3>见红：最常见的开头</h3>
+          <p>见红通常是黏液里带少量血丝，颜色偏粉或褐红，量明显少于月经。出现见红后不必立刻冲去医院，多数人在24至72小时内进入产程，可以趁这段时间洗头、补觉、记录宫缩。</p>
+          <ul>
+            <li>记录见红时间与颜色变化</li>
+            <li>分泌物突然增多要告知医生</li>
+            <li>出血量接近月经需立即就诊</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">💧</span>
+          <h3>破水：需要立即行动</h3>
+          <p>羊水一旦流出，往往是突然一股温热液体，且无法像尿液那样自主憋住。破水后应平躺垫高臀部、换上干净护垫，尽快入院，避免站立走动和洗澡，降低感染风险。</p>
+          <ul>
+            <li>记下破水时间与液体颜色</li>
+            <li>判断是否为淡绿色或浑浊</li>
+            <li>勿冲洗、勿使用棉条</li>
+          </ul>
+        </article>
+        <article class="card">
+          <span class="icon" aria-hidden="true">⏱️</span>
+          <h3>规律宫缩：产程的发动机</h3>
+          <p>真正的临产宫缩有节律、会逐渐增强，痛感从腰骶部向前腹扩散。初产妇一般间隔五六分钟一次、每次持续三十秒以上就该动身。假性宫缩则没有规律，休息后会自行缓解。</p>
+          <ul>
+            <li>用手机记录间隔与时长</li>
+            <li>宫缩时深呼吸而非屏气</li>
+            <li>胎动明显减少要马上就医</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="bag">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Checklist</span>
+        <h2>待产包清单：分四类打包，孕妇超级大肚子要生了也不慌</h2>
+        <p>点击卡片可勾选已完成的项目，下方筛选标签可以只看某一类。建议36周前打包完成，并把最常用的证件资料放在随身小包里。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="待产包分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="doc">证件资料</button>
+        <button class="chip" data-filter="mom">妈妈用品</button>
+        <button class="chip" data-filter="baby">宝宝用品</button>
+        <button class="chip" data-filter="home">居家准备</button>
+      </div>
+      <div class="checklist-grid" id="checklist">
+        <article class="check-item" data-cat="doc">
+          <span class="tick" aria-hidden="true">✓</span>
+          <div><h3>身份证与医保卡</h3><p>夫妻双方身份证、医保卡、母子健康手册，单独放在透明文件袋里。</p><span class="tag">证件资料</span></div>
+        </article>
+        <article class="check-item" data-cat="doc">
+          <span class="tick" aria-hidden="true">✓</span>
+          <div><h3>产检记录全套</h3><p>包括B超单、血检报告、胎心监护单，医生据此快速判断产程风险。</p><span class="tag">证件资料</span></div>
+        </article>
+        <article class="check-item" data-cat="mom">
+          <span class="tick" aria-hidden="true">✓</span>
+          <div><h3>前开襟哺乳衣</h3><p>两到三套宽松前开口睡衣，方便内检与产后哺乳，选纯棉透气材质。</p><span class="tag">妈妈用品</span></div>
+        </article>
+        <article class="check-item" data-cat="mom">
+          <span class="tick" aria-hidden="true">✓</span>
+          <div><h3>产褥垫与长款卫生巾</h3><p>产褥垫铺垫在病床上方便更换，配合计量型卫生巾观察产后出血量。</p><span class="tag">妈妈用品</span></div>
+        </article>
+        <article class="check-item" data-cat="mom">
+          <span class="tick" aria-hidden="true">✓</span>
+          <div><h3>吸管杯与能量零食</h3><p>宫缩间隙躺卧喝水更方便，巧克力、功能饮料可在第二产程补充体力。</p><span class="tag">妈妈用品</span></div>
+        </article>
+        <article class="check-item" data-cat="baby">
+          <span class="tick" aria-hidden="true">✓</span>
+          <div><h3>新生儿连体衣与包被</h3><p>52码连体衣两套、薄厚包被各一条，提前洗净晾晒并装袋。</p><span class="tag">宝宝用品</span></div>
+        </article>
+        <article class="check-item" data-cat="baby">
+          <span class="tick" aria-hidden="true">✓</span>
+          <div><h3>纸尿裤与湿巾</h3><p>NB码纸尿裤一包、无香湿巾与护臀膏，新生儿前三天的用量足够。</p><span class="tag">宝宝用品</span></div>
+        </article>
+        <article class="check-item" data-cat="baby">
+          <span class="tick" aria-hidden="true">✓</span>
+          <div><h3>小罐配方奶备选</h3><p>若母乳启动较慢，可在医生指导下少量补充，不必整箱囤货。</p><span class="tag">宝宝用品</span></div>
+        </article>
+        <article class="check-item" data-cat="home">
+          <span class="tick" aria-hidden="true">✓</span>
+          <div><h3>入院路线与备选交通</h3><p>夜间打车、家人开车两条路线都写下来，提前确认医院夜间入口。</p><span class="tag">居家准备</span></div>
+        </article>
+        <article class="check-item" data-cat="home">
+          <span class="tick" aria-hidden="true">✓</span>
+          <div><h3>陪产人通讯录</h3><p>把产检医生、医院电话、两位陪产人号码写在纸上，防止手机没电。</p><span class="tag">居家准备</span></div>
+        </article>
+        <p class="empty" id="emptyTip" hidden>没有找到对应分类的物品，试试其他标签。</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Timeline</span>
+        <h2>从肚子发紧到见到宝宝：入院流程时间线</h2>
+        <p>提前熟悉流程，能在宫缩来袭时把注意力留给自己而不是找路。以下节奏供参考，具体情况以医院现场指引为准。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item"><strong>0—2小时 · 确认信号</strong><p>发现见红或规律宫缩后，先记录时间与间隔，同时确认胎动是否正常。若为破水，立即平躺并通知家人。</p></div>
+        <div class="tl-item"><strong>2—4小时 · 出发入院</strong><p>带上待产包与证件，选择平缓路线。宫缩期间避免进食过量，可少量喝温水。</p></div>
+        <div class="tl-item"><strong>入院检查 · 评估产程</strong><p>护士会测血压、胎心监护与内检，评估宫口开指情况，决定进入待产室还是先观察。</p></div>
+        <div class="tl-item"><strong>第一产程 · 拉长呼吸</strong><p>宫缩间隔逐渐缩短，用腹式呼吸配合家人按摩腰背部，保存体力，不必过早用力。</p></div>
+        <div class="tl-item"><strong>第二产程 · 配合用力</strong><p>宫口开全后按助产士指示在宫缩高峰向下用力，间歇期彻底放松，这一阶段通常最有成就感。</p></div>
+        <div class="tl-item"><strong>产后两小时 · 观察与早接触</strong><p>胎盘娩出后留在产房观察出血与子宫收缩，尽早皮肤接触与尝试哺乳，有助于建立亲密关系。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow" style="color:var(--accent);font-size:.78rem;letter-spacing:.16em;font-weight:700">Care</span>
+        <h2>肚子大得行动困难时，孕晚期这样减轻负担</h2>
+        <p style="color:var(--ink-soft);margin-bottom:.6rem">孕妇超级大肚子要生了的阶段，子宫顶着胃和膈肌，翻身、久站、爬楼都变成体力活。与其硬扛，不如调整几个生活细节，让最后几周过得舒服些。</p>
+        <ul>
+          <li><b>左侧卧 + 膝间枕：</b>下肢消肿更快，翻身时先在床上分步挪动。</li>
+          <li><b>少量多餐：</b>胃部受压容易反酸，每天五到六餐，睡前一小时不再进食。</li>
+          <li><b>托腹带辅助：</b>出门散步时使用，缓解腰骶压力，回家后记得取下。</li>
+          <li><b>每天轻度活动：</b>饭后慢走二十至三十分钟，有助入盆与睡眠。</li>
+          <li><b>水肿与头痛警惕：</b>突发头痛、视物模糊或手脸明显肿胀，需立即联系医生。</li>
+        </ul>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1550831107-1553da8c8464?auto=format&fit=crop&w=1000&q=70" alt="孕晚期孕妇侧卧休息，旁边放着托腹垫和待产清单">
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Notes</span>
+        <h2>孕妈笔记：临产前那些真实的细节</h2>
+        <p>来自不同孕周的记录视角，点一点“有用”和“收藏”，把对你最有帮助的几篇留下来。</p>
+      </div>
+      <div class="article-grid">
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=800&q=70" alt="孕妇超级大肚子要生了，在走廊慢慢散步准备入院">
+          <div class="article-body">
+            <h3>凌晨三点，第一次数清了宫缩</h3>
+            <p>把手机秒表打开，痛起来按一下，结束后再按一下。一小时后看着间隔从八分钟缩到五分钟，心里反而稳了。原来数字比想象更让人安心。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="128" aria-label="标记有用">👍 有用 <span>128</span></button>
+              <button class="fav-btn" aria-label="收藏本文">☆ 收藏</button>
+              <span>36周+4 · 头胎</span>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1607990281513-2c110a25bd8c?auto=format&fit=crop&w=800&q=70" alt="家人陪孕晚期孕妇整理待产包证件与婴儿衣物">
+          <div class="article-body">
+            <h3>待产包最后一格：给陪产人的说明纸</h3>
+            <p>我写了一张纸塞进包侧袋——医保卡在哪、我吃什么药、父母电话、医院夜间入口怎么走。后来是它让老公在慌乱里没走错一次。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="96" aria-label="标记有用">👍 有用 <span>96</span></button>
+              <button class="fav-btn" aria-label="收藏本文">☆ 收藏</button>
+              <span>37周+1 · 二胎</span>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1531983412531-1f49a365ffed?auto=format&fit=crop&w=800&q=70" alt="孕妇超级大肚子要生了，产前在医院做胎心监护">
+          <div class="article-body">
+            <h3>破水后那十分钟，我们做对了什么</h3>
+            <p>突然一股温热，我立刻躺下垫高臀部，让家人拿上证件开车。没有洗头、没有来回走动、没有下楼取东西——后来护士说，这十分钟很关键。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="152" aria-label="标记有用">👍 有用 <span>152</span></button>
+              <button class="fav-btn" aria-label="收藏本文">☆ 收藏</button>
+              <span>38周+6 · 头胎</span>
+            </div>
+          </div>
+        </article>
+        <article class="article-card">
+          <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=70" alt="孕妈在病床上休息，准备迎接分娩">
+          <div class="article-body">
+            <h3>宫缩间歇，我学会了一件事：放松</h3>
+            <p>用力不是一直用力。宫缩来时跟着助产士的节奏，走了就彻底松下来，喝口水、闭眼三十秒。第二轮体力明显比第一轮够用。</p>
+            <div class="meta">
+              <button class="like-btn" data-count="88" aria-label="标记有用">👍 有用 <span>88</span></button>
+              <button class="fav-btn" aria-label="收藏本文">☆ 收藏</button>
+              <span>39周+2 · 头胎</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>把这份指南保存下来，发动时不慌</h2>
+          <p>复制页面链接发给陪产人和家人，或在浏览器中收藏本页。待产包清单可反复勾选，临产当天的流程时间线也能随时对照。</p>
+        </div>
+        <div style="display:flex;gap:.75rem;flex-wrap:wrap">
+          <button class="btn btn-ghost" id="copyLink">🔗 复制页面链接</button>
+          <button class="btn btn-ghost" id="shareBtn">📤 分享给家人</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于孕妇超级大肚子要生了，常被问到的六个问题</h2>
+        <p>点击问题展开答案，遇到拿不准的情况，请优先联系产科医生或直接前往医院。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq">
+          <button class="faq-q">肚子特别大，是不是一定会推迟发动？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>肚子大小与发动时间没有必然关系。腹围受胎儿位置、羊水量、母亲体型和胎次影响，腰腹显大但胎位正常的孕妈也可能按时见红。真正判断依据是宫缩节律、宫颈变化与胎动情况，按期产检即可。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q">假性宫缩和真临产怎么区分？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>假性宫缩多无规律、强度不稳定，换个姿势或躺下休息后通常减轻，痛感集中在腹部；临产宫缩有节律、间隔越来越短、强度逐渐增加，越走越明显，常伴随腰部酸胀与见红。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q">待产包必须提前多久准备好？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议36周前全部装袋，并放在门口或车内方便拿取的位置。孕晚期随时可能发动，提前准备好可避免深夜临时翻找。证件资料务必单独成袋，随时携带。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q">破水后能不能先洗澡再去医院？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不建议。破水后子宫与外界相通，洗澡或冲洗会增加感染风险。正确做法是平躺、垫高臀部、更换干净护垫，记录破水时间与液体颜色，尽快前往医院。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q">什么情况必须立刻去医院？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>出血量接近或超过月经、胎动明显减少或消失、持续性剧烈腹痛、头痛伴视物模糊、破水后液体呈绿色或浑浊，都应立即就诊，不要等待观察。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q">陪产人能做什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>跑腿与沟通是关键。帮孕妇记录宫缩间隔、递水递纸巾、按节奏提醒呼吸、及时呼叫医护、保管证件与物品。提前分工，让孕妇只需专注呼吸与用力。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>孕妇超级大肚子要生了</h3>
+        <p>面向孕晚期家庭的待产指南，聚焦临产征兆识别、待产包准备与入院流程，帮助孕妇超级大肚子要生了的时刻从容有序。</p>
+      </div>
+      <div>
+        <h3>核心内容</h3>
+        <ul>
+          <li><a href="#signs">临产征兆辨识</a></li>
+          <li><a href="#bag">待产包清单</a></li>
+          <li><a href="#process">入院流程时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>延伸阅读</h3>
+        <ul>
+          <li><a href="#stories">孕妈真实笔记</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>温馨提示</h3>
+        <ul>
+          <li>本页内容仅作孕产知识参考</li>
+          <li>具体诊疗请遵从医生建议</li>
+          <li>紧急情况请立即就医</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 孕妇超级大肚子要生了 · 孕晚期待产指南</span>
+      <span>内容更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <h3 id="modalTitle">分享给陪产家人</h3>
+    <p>把本页链接发给家人或准爸爸，待产包清单与入院流程可以一起对照确认，临产时减少反复沟通。</p>
+    <p id="modalLink" style="word-break:break-all;color:var(--brand-dark);font-weight:600"></p>
+    <button class="modal-close" id="modalClose">我知道了</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"孕妇超级大肚子要生了",
+  "url":"https://example.com/late-pregnancy-guide",
+  "description":"孕晚期孕妈超级大肚子要生了的临产征兆、待产包清单、入院流程与分娩护理指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"孕妇超级大肚子要生了",
+    "logo":"https://example.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/late-pregnancy-guide?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  var toastEl=document.getElementById('toast'),toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* mobile nav */
+  var navToggle=document.getElementById('navToggle'),nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){nav.classList.remove('open');navToggle.setAttribute('aria-expanded','false');navToggle.textContent='☰ 菜单';}
+    });
+  });
+
+  /* search */
+  var input=document.getElementById('searchInput'),hint=document.getElementById('searchHint');
+  input.addEventListener('input',function(){
+    var v=input.value.trim();
+    if(!v){hint.classList.remove('show');hint.textContent='';return;}
+    var hits=[];
+    document.querySelectorAll('#checklist .check-item').forEach(function(el){
+      if(el.textContent.indexOf(v)>-1) hits.push(el.querySelector('h3').textContent);
+    });
+    document.querySelectorAll('.faq-q').forEach(function(el){
+      if(el.textContent.indexOf(v)>-1) hits.push(el.textContent.replace('+','').trim());
+    });
+    if(hits.length){
+      hint.textContent='相关：'+hits.slice(0,3).join('、');
+    }else{
+      hint.textContent='未找到“'+v+'”，可尝试“破水”“待产包”“宫缩”等关键词。';
+    }
+    hint.classList.add('show');
+  });
+  input.addEventListener('keydown',function(e){
+    if(e.key==='Enter'&&input.value.trim()){
+      e.preventDefault();
+      var v=input.value.trim();
+      var first=document.querySelector('#checklist .check-item h3');
+      for(var i=0;i<document.querySelectorAll('#checklist .check-item').length;i++){
+        var el=document.querySelectorAll('#checklist .check-item')[i];
+        if(el.textContent.indexOf(v)>-1){el.scrollIntoView({behavior:'smooth',block:'center'});toast('已定位到相关内容');return;}
+      }
+      toast('暂无完全匹配项，可点击上方标签筛选');
+    }
+  });
+
+  /* checklist filter + toggle */
+  var chips=document.querySelectorAll('.chip'),items=document.querySelectorAll('#checklist .check-item'),emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      var f=c.getAttribute('data-filter'),shown=0;
+      items.forEach(function(it){
+        var ok=(f==='all'||it.getAttribute('data-cat')===f);
+        it.style.display=ok?'flex':'none';
+        if(ok)shown++;
+      });
+      emptyTip.hidden=shown!==0;
+    });
+  });
+  items.forEach(function(it){
+    it.addEventListener('click',function(){
+      it.classList.toggle('done');
+    });
+  });
+
+  /* likes & favorites */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('active')){
+        btn.classList.remove('active');
+        btn.setAttribute('data-count',n-1);
+        btn.querySelector('span').textContent=n-1;
+      }else{
+        btn.classList.add('active');
+        btn.setAttribute('data-count',n+1);
+        btn.querySelector('span').textContent=n+1;
+        toast('已标记为有用');
+      }
+    });
+  });
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('active');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      toast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq').forEach(function(f){
+    f.querySelector('.faq-q').addEventListener('click',function(){
+      var open=f.classList.toggle('open');
+      f.querySelector('.faq-q').setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('页面链接已复制');}catch(e){toast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* share modal */
+  var modal=document.getElementById('modal');
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    document.getElementById('modalLink').textContent=location.href;
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal)modal.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape')modal.classList.remove('show');
+  });
+
+  /* back to top */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
